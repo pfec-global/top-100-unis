@@ -9,12 +9,11 @@ import Footer from "@/components/Footer";
 import LifeChanging from "@/components/LifeChanging";
 import Audience from "@/components/Audience";
 import LimitedSeats from "@/components/LimitedSeats";
-import RegisterModalProvider from "@/components/RegisterModal";
 import ScrollTop from "@/components/ScrollTop";
 
 export default function Home() {
   return (
-    <RegisterModalProvider>
+    <>
       <Header />
       <main>
         <Hero />
@@ -29,6 +28,6 @@ export default function Home() {
       </main>
       <Footer />
       <ScrollTop />
-    </RegisterModalProvider>
+    </>
   );
 }

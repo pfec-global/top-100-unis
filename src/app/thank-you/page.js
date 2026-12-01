@@ -3,7 +3,6 @@ import Link from "next/link";
 import { asset } from "@/lib/asset";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import RegisterModalProvider from "@/components/RegisterModal";
 
 export const metadata = {
   title: "Thank You | PFEC Global",
@@ -18,7 +17,7 @@ const steps = [
 
 export default function ThankYou() {
   return (
-    <RegisterModalProvider>
+    <>
       <Header homeHref={asset("/")} />
 
       <main className="bg-[#f7f7f8]">
@@ -89,6 +88,6 @@ export default function ThankYou() {
       </main>
 
       <Footer />
-    </RegisterModalProvider>
+    </>
   );
 }
