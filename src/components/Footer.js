@@ -7,7 +7,7 @@ import Reveal from "./Reveal";
 const stats = [
   { to: 22000, suffix: "+", label: ["Students", "Assisted"] },
   { to: 550, suffix: "+", label: ["Institutions across", "11 Countries"] },
-  { to: 19, suffix: "+", label: ["Years of", "Experience"] },
+  { to: 20, suffix: "+", label: ["Years of", "Experience"] },
   { to: 17, suffix: "", label: ["Offices across", "the Globe"] },
 ];
 
