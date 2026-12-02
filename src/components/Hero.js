@@ -15,9 +15,9 @@ export default function Hero() {
         <div className="grid gap-8 px-5 pt-12 sm:px-10 sm:pt-16 lg:grid-cols-[1.15fr_1fr] lg:gap-12 lg:px-16 lg:pt-20 xl:px-24">
           <h1 className="animate-[fadeUp_.8s_ease-out_both] font-display text-[clamp(3rem,8.5vw,5.5rem)] leading-[0.95] tracking-[0.005em] text-cream uppercase">
             Are you eligible for <br className="hidden sm:block" />
-            the world&rsquo;s <span className="relative inline-block text-white">
-              top 100
-              <svg aria-hidden viewBox="0 0 200 12" preserveAspectRatio="none" className="absolute -bottom-1 left-0 h-2.5 w-full text-accent">
+            the world&rsquo;s <span className="top100-alive relative inline-block text-white">
+              <span className="top100-shine">top 100</span>
+              <svg aria-hidden viewBox="0 0 200 12" preserveAspectRatio="none" className="absolute bottom-[0.02em] left-0 h-2.5 w-full text-accent">
                 <path d="M2 9C50 3 150 3 198 8" pathLength="1" className="underline-progress" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" />
               </svg>
             </span>

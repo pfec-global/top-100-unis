@@ -109,6 +109,41 @@ body {
   animation-play-state: paused;
 }
 
+/* "TOP 100" in the hero (Hero.js) — like the "7+ Band" badge on Enhance English:
+   it stamps down into place once, just after the heading arrives, and lands straight
+   (in line with the rest of the heading), while a shine sweeps across the letters every few seconds. */
+.top100-alive {
+  animation: top100-stamp 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) 0.45s both;
+}
+@keyframes top100-stamp {
+  from { opacity: 0; scale: 2.2; rotate: -12deg; }
+  to { opacity: 1; scale: 1; rotate: 0deg; }
+}
+.top100-shine {
+  background: linear-gradient(110deg, #fff 0 42%, #fff6d6 47%, #f7c64a 50%, #fff6d6 53%, #fff 58% 100%);
+  background-size: 300% 100%;
+  background-position: 100% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: top100-shine 3.6s ease-in-out 1.6s infinite;
+}
+@keyframes top100-shine {
+  0% { background-position: 100% 0; }
+  35%, 100% { background-position: 0% 0; }
+}
+
+/* Benefit cards in "A Life Changing Opportunity" (LifeChanging.js): slow, smooth up-and-down float.
+   Uses `transform`, so it adds on top of the hover lift (which uses `translate`). */
+.card-float {
+  animation: cardFloat 9s ease-in-out infinite;
+  will-change: transform;
+}
+@keyframes cardFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

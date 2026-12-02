@@ -57,11 +57,17 @@ export default function LifeChanging() {
                 as="li"
                 key={b.title}
                 delay={i * 100}
-                className={`group rounded-2xl bg-white/65 p-6 shadow-[0_18px_40px_-24px_rgba(39,10,148,0.35)] ring-1 ring-white backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/85 hover:shadow-[0_24px_50px_-22px_rgba(39,10,148,0.45)] lg:absolute lg:w-[290px] xl:w-[310px] ${positions[i]}`}
+                className={`lg:absolute lg:w-[290px] xl:w-[310px] ${positions[i]}`}
               >
-                <p className="text-xl font-light text-accent">{String(i + 1).padStart(2, "0")}</p>
-                <h3 className="mt-2 text-lg leading-snug font-bold text-brand sm:text-xl">{b.title}</h3>
-                <p className="mt-2 text-[13px] leading-relaxed text-ink/75">{b.text}</p>
+                {/* Inner layer floats gently (globals.css .card-float); each card is offset so they drift out of step */}
+                <div
+                  className="card-float group h-full rounded-2xl bg-white/65 p-6 shadow-[0_18px_40px_-24px_rgba(39,10,148,0.35)] ring-1 ring-white backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:bg-white/85 hover:shadow-[0_24px_50px_-22px_rgba(39,10,148,0.45)]"
+                  style={{ animationDelay: `${-i * 2.1}s` }}
+                >
+                  <p className="text-xl font-light text-accent">{String(i + 1).padStart(2, "0")}</p>
+                  <h3 className="mt-2 text-lg leading-snug font-bold text-brand sm:text-xl">{b.title}</h3>
+                  <p className="mt-2 text-[13px] leading-relaxed text-ink/75">{b.text}</p>
+                </div>
               </Reveal>
             ))}
           </ol>
@@ -70,7 +76,7 @@ export default function LifeChanging() {
           <Reveal className="relative z-20 mx-auto mt-6 flex max-w-[560px] flex-col items-center gap-4 rounded-2xl bg-white p-6 text-center shadow-[0_24px_60px_-24px_rgba(39,10,148,0.45)] sm:flex-row sm:justify-between sm:text-left lg:absolute lg:bottom-8 lg:left-1/2 lg:mt-0 lg:w-[560px] lg:-translate-x-1/2">
             <p className="text-base leading-snug text-ink sm:max-w-[240px]">Ready to Turn your Study Abroad Dreams into Reality?</p>
             <div className="flex flex-col items-center gap-2">
-              <CtaButton size="md" arrow={false} className="px-7">
+              <CtaButton size="md" className="px-7">
                 Book Free Consultation
               </CtaButton>
               <p className="text-xs text-ink/70">✨ Free Guidance | Open Now ✨</p>

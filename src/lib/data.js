@@ -4,6 +4,7 @@ export const marqueeUniversities = [
   { src: asset("/all_uni/uni7.png"), name: "UNSW Sydney – 19th in the World", w: 464 },
   { src: asset("/all_uni/uni8.png"), name: "The University of Sydney – 28th in the World", w: 521 },
   { src: asset("/all_uni/uni3.png"), name: "Monash University – 31st in the World", w: 521 },
+  { src: asset("/all_uni/uni14.png"), name: "Monash University Malaysia – 31st in the World", w: 481 },
   { src: asset("/all_uni/uni2.png"), name: "The University of Queensland – 40th in the World", w: 524 },
   { src: asset("/all_uni/uni12.png"), name: "The University of Manchester – 40th in the World", w: 342 },
   { src: asset("/all_uni/uni1.png"), name: "Australian National University – 45th in the World", w: 521 },
@@ -43,11 +44,20 @@ export const destinations = [
       { src: asset("/uk_uni/uk_uni_4.png"), name: "University of Glasgow – 80th in the World" },
     ],
   },
+  // `half: true` — two consecutive half entries show as two separate cards side by side
   {
     id: "canada",
     country: "Canada",
     flag: asset("/country_flag/canada.png"),
+    half: true,
     unis: [{ src: asset("/ca_uni/ca_uni.png"), name: "The University of British Columbia – 45th in the World", w: 345, h: 98 }],
+  },
+  {
+    id: "malaysia",
+    country: "Malaysia",
+    flag: asset("/country_flag/malaysia.png"),
+    half: true,
+    unis: [{ src: asset("/my_uni/Monash-Malaysia.png"), name: "Monash University Malaysia – 31st in the World", w: 576, h: 198 }],
   },
 ];
 
